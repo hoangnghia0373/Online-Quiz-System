@@ -20,3 +20,5 @@ create table questiontable(question varchar2(40),a varchar2(40),b varchar2(40),c
 ALTER TABLE studenttable ADD PRIMARY KEY (USERID);
 
 ALTER TABLE admintable ADD PRIMARY KEY (USERID);
+
+TATUANHAI
